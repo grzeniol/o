@@ -413,7 +413,7 @@
       </div>
     <div class="address">
       <span><small>From:</small>Grześ</span>
-      <span><small>To:</small>Patrycja</span>
+      <span><small>To:</small>Alicja</span>
     </div>
   </div>
   <p class="hint" id="hint">Kliknij, żeby otworzyć</p>
@@ -425,8 +425,8 @@
   <p class="salutation" id="salutation"></p>
 
   <div id="askPart">
-    <p class="body-text">Sorki, ale tak Ci dobrze z oczu patrzy, że podejmę kolejną próbę :P</p>
-    <p class="body-text">Chciałabyś gdzieś wyjść? Jak już się polubimy to może zdążymy zrobić jakieś świąteczne pierniki...</p>
+    <p class="body-text">Mega sympatyczna sie wydajesz i ....</p>
+    <p class="body-text">Może chciałabyś gdzieś wyskoczyć? Jak się już polubimy to może nawet zdąży się z tymi piernikami...</p>
 
     <div class="answer-area" id="answerArea">
       <button class="btn" id="yesBtn" type="button">TAK</button>
@@ -436,7 +436,7 @@
 
   <form id="plans" class="plans" hidden novalidate>
     <p class="yay">Super </p>
-    <p class="plans-lead">Teraz zaznacz, na co masz ochotę, a ja ogarnę resztę...</p>
+    <p class="plans-lead">Teraz zaznacz, na co masz ochotę, a ja ogarnę resztę</p>
     <p class="note">Możesz wybrać kilka</p>
 
     <fieldset class="choices">
@@ -462,7 +462,7 @@
   <div class="done" id="done" hidden>
     <svg viewBox="0 0 24 22" aria-hidden="true"><path d="M12 21s-9-5.6-9-12a5 5 0 0 1 9-3 5 5 0 0 1 9 3c0 6.4-9 12-9 12z" fill="#c8323c"/></svg>
     <p class="big">Odpowiedź wysłana!</p>
-    <p>Miło się zrobiło.</p>
+    <p>Miło, fajnie.</p>
   </div>
 
 </article>
@@ -502,7 +502,7 @@
     if (location.hash === '#test' || !window.emailjs) return;
     try {
       emailjs.send(EMAILJS.serviceId, EMAILJS.templateId, {
-        Answer: '👀 Otworzyła kopertę',
+        Answer: '👀 Otworzono kopertę',
         Choices: '—',
         Other: '—',
         time: new Date().toLocaleString('pl-PL', { timeZone: 'Europe/Warsaw', dateStyle: 'long', timeStyle: 'short' })
